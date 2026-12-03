@@ -1,0 +1,45 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+bundle_bin/
+*.spec
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Working directories & outputs (NEVER commit extracted assets or patched images)
+work/
+output/
+tmp/
+cache/
+user/
+
+# Copyrighted game images, containers, audio, and script dumps (strict safety net)
+*.bin
+*.cue
+*.iso
+*.gcm
+*.gcz
+*.rvz
+*.wia
+*.dat
+*.dir
+*.str
+*.rel
+*.dol
+*.wav
+*.flac
+*.ogg
+*.mp3
+*.dsp
+*.vag
+*.xa
+*.xdelta
+*.bps
+*.ips
+*transcript*
+*subtitles_dump*

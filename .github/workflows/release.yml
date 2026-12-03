@@ -1,0 +1,136 @@
+name: Build Portable Releases
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    name: Pre-Release Tests & Copyright Audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+      - run: uv sync --extra dev --extra gui
+      - run: uv run pytest -v
+      - run: uv run codec-14085 audit-repo
+
+  build-windows:
+    name: Build Windows x64 Portable
+    needs: audit
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependencies
+        run: |
+          uv sync --extra gui
+          uv pip install pyinstaller
+
+      - name: Download portable ffmpeg.exe
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path bundle_bin | Out-Null
+          Invoke-WebRequest -Uri "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip" -OutFile ffmpeg.zip
+          Expand-Archive -Path ffmpeg.zip -DestinationPath ffmpeg_tmp -Force
+          $ff = Get-ChildItem -Path ffmpeg_tmp -Recurse -Filter "ffmpeg.exe" | Select-Object -First 1
+          Copy-Item $ff.FullName -Destination "bundle_bin\ffmpeg.exe"
+          Remove-Item -Recurse -Force ffmpeg.zip, ffmpeg_tmp
+
+      - name: Bundle GUI executable with PyInstaller
+        run: |
+          uv run pyinstaller --noconfirm --clean --onedir --windowed `
+            --name "Codec-140.85" `
+            --add-data "profiles;profiles" `
+            --add-data "bundle_bin;bin" `
+            --collect-all customtkinter `
+            --collect-all zstandard `
+            scripts/launch_gui.py
+
+      - name: Package Windows ZIP
+        shell: pwsh
+        run: |
+          Copy-Item README.md, LICENSE -Destination "dist\Codec-140.85\"
+          Compress-Archive -Path "dist\Codec-140.85\*" -DestinationPath "Codec-140.85-windows-x64.zip" -Force
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Codec-140.85-windows-x64
+          path: Codec-140.85-windows-x64.zip
+
+  build-linux:
+    name: Build Linux x64 Portable
+    needs: audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y binutils
+          uv sync --extra gui
+          uv pip install pyinstaller
+
+      - name: Download static ffmpeg binary
+        run: |
+          mkdir -p bundle_bin
+          curl -fsSL "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz" -o ffmpeg.tar.xz
+          tar -xf ffmpeg.tar.xz --wildcards --strip-components=2 -C bundle_bin "*/bin/ffmpeg"
+          chmod +x bundle_bin/ffmpeg
+          rm -f ffmpeg.tar.xz
+
+      - name: Bundle GUI executable with PyInstaller
+        run: |
+          uv run pyinstaller --noconfirm --clean --onedir \
+            --name "Codec-140.85" \
+            --add-data "profiles:profiles" \
+            --add-data "bundle_bin:bin" \
+            --collect-all customtkinter \
+            --collect-all zstandard \
+            scripts/launch_gui.py
+
+      - name: Package Linux tar.gz
+        run: |
+          cp README.md LICENSE dist/Codec-140.85/
+          tar -C dist -czf Codec-140.85-linux-x64.tar.gz Codec-140.85
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Codec-140.85-linux-x64
+          path: Codec-140.85-linux-x64.tar.gz
+
+  publish-release:
+    name: Publish GitHub Release
+    needs: [build-windows, build-linux]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: release_assets
+          merge-multiple: true
+
+      - name: Generate SHA256SUMS
+        run: |
+          cd release_assets
+          sha256sum * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: release_assets/*

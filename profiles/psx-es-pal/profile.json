@@ -1,0 +1,28 @@
+{
+  "id": "psx-es-pal",
+  "name": "Español — España (PS1 PAL SLES-01734/11734 -> GC USA GGSEA4)",
+  "source": {
+    "platform": "psx",
+    "language": "es-ES",
+    "discs": {
+      "1": { "product_id": "SLES_017.34", "label": "PS1 PAL ES Disc 1 (SLES_017.34)" },
+      "2": { "product_id": "SLES_117.34", "label": "PS1 PAL ES Disc 2 (SLES_117.34)" }
+    }
+  },
+  "target": {
+    "platform": "gc",
+    "game_id": "GGSEA4",
+    "revision": 0,
+    "language_gecko_code": {
+      "name": "Language Modifier - Spanish [Ralf]",
+      "code": "04006500 38000005"
+    }
+  },
+  "audio_defaults": {
+    "target_sample_rate": 32000,
+    "match_loudness": true,
+    "gentle_denoise": true,
+    "max_time_stretch_ratio": 1.12,
+    "on_missing": "keep"
+  }
+}

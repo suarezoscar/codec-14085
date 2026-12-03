@@ -1,0 +1,4626 @@
+{
+  "schema_version": 1,
+  "profile_id": "psx-es-pal",
+  "language": "Spanish",
+  "lang_code": "es",
+  "default_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "low_vram_model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+  "entries": [
+    {
+      "tts_voiced_index": 43,
+      "tts_offset": "0x00b3a800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7f564",
+          "start_tick": 0,
+          "end_tick": 599,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3598881,
+              "length": 26
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x124a10",
+          "start_tick": 766,
+          "end_tick": 1978,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3598908,
+              "length": 66
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 100,
+      "tts_offset": "0x01942000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7f564",
+          "start_tick": 0,
+          "end_tick": 1086,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314019,
+              "length": 43
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1226,
+          "end_tick": 2326,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314063,
+              "length": 56
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 101,
+      "tts_offset": "0x0194b000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7f564",
+          "start_tick": 0,
+          "end_tick": 682,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316472,
+              "length": 25
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 919,
+          "end_tick": 1532,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316498,
+              "length": 15
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1602,
+          "end_tick": 2201,
+          "action": "silence"
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0xb7f564",
+          "start_tick": 2284,
+          "end_tick": 2548,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316527,
+              "length": 11
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 4,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2730,
+          "end_tick": 3663,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316539,
+              "length": 22
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 5,
+          "speaker_id": "0xb7f564",
+          "start_tick": 3747,
+          "end_tick": 4011,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316562,
+              "length": 8
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 6,
+          "speaker_id": "0x35d30d",
+          "start_tick": 4179,
+          "end_tick": 6045,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316571,
+              "length": 92
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 7,
+          "speaker_id": "0x35d30d",
+          "start_tick": 6255,
+          "end_tick": 7118,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316664,
+              "length": 55
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 8,
+          "speaker_id": "0xb7f564",
+          "start_tick": 7230,
+          "end_tick": 7550,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316720,
+              "length": 15
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 9,
+          "speaker_id": "0x35d30d",
+          "start_tick": 7690,
+          "end_tick": 8651,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316736,
+              "length": 39
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 102,
+      "tts_offset": "0x01967000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1044,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314120,
+              "length": 46
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0xb7f564",
+          "start_tick": 1198,
+          "end_tick": 1615,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314167,
+              "length": 21
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1741,
+          "end_tick": 2535,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314189,
+              "length": 23
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0xb7f564",
+          "start_tick": 2716,
+          "end_tick": 3078,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314213,
+              "length": 15
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 4,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3190,
+          "end_tick": 3649,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314229,
+              "length": 23
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 5,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3789,
+          "end_tick": 5112,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314253,
+              "length": 78
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 6,
+          "speaker_id": "0x35d30d",
+          "start_tick": 5308,
+          "end_tick": 6742,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314332,
+              "length": 107
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 7,
+          "speaker_id": "0x35d30d",
+          "start_tick": 6993,
+          "end_tick": 8358,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314440,
+              "length": 84
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 8,
+          "speaker_id": "0xb7f564",
+          "start_tick": 8470,
+          "end_tick": 9459,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314525,
+              "length": 54
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 9,
+          "speaker_id": "0x35d30d",
+          "start_tick": 9571,
+          "end_tick": 11201,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314580,
+              "length": 84
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 10,
+          "speaker_id": "0xb7f564",
+          "start_tick": 11563,
+          "end_tick": 12148,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314665,
+              "length": 27
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 11,
+          "speaker_id": "0x35d30d",
+          "start_tick": 12218,
+          "end_tick": 13332,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314693,
+              "length": 63
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 103,
+      "tts_offset": "0x019a2000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7f564",
+          "start_tick": 0,
+          "end_tick": 1365,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314757,
+              "length": 85
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1434,
+          "end_tick": 2116,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314843,
+              "length": 30
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 104,
+      "tts_offset": "0x019ac800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7f564",
+          "start_tick": 0,
+          "end_tick": 208,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316720,
+              "length": 15
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 334,
+          "end_tick": 988,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314189,
+              "length": 23
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0xb7f564",
+          "start_tick": 1017,
+          "end_tick": 2368,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314874,
+              "length": 40
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2452,
+          "end_tick": 4374,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314915,
+              "length": 79
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 4,
+          "speaker_id": "0x35d30d",
+          "start_tick": 4541,
+          "end_tick": 5948,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12314995,
+              "length": 66
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 5,
+          "speaker_id": "0xb7f564",
+          "start_tick": 6004,
+          "end_tick": 7438,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315062,
+              "length": 79
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 6,
+          "speaker_id": "0x35d30d",
+          "start_tick": 7509,
+          "end_tick": 8052,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315142,
+              "length": 33
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 7,
+          "speaker_id": "0xb7f564",
+          "start_tick": 8108,
+          "end_tick": 9083,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315176,
+              "length": 50
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 8,
+          "speaker_id": "0x35d30d",
+          "start_tick": 9125,
+          "end_tick": 9905,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315227,
+              "length": 34
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 9,
+          "speaker_id": "0xb7f564",
+          "start_tick": 9961,
+          "end_tick": 10755,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315262,
+              "length": 30
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 10,
+          "speaker_id": "0x35d30d",
+          "start_tick": 10825,
+          "end_tick": 11061,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315293,
+              "length": 8
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 11,
+          "speaker_id": "0xb7f564",
+          "start_tick": 11103,
+          "end_tick": 11548,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315302,
+              "length": 14
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 105,
+      "tts_offset": "0x019db000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1100,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315317,
+              "length": 61
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 106,
+      "tts_offset": "0x019e1800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7f564",
+          "start_tick": 0,
+          "end_tick": 835,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315379,
+              "length": 36
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1044,
+          "end_tick": 2061,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315416,
+              "length": 65
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0xb7f564",
+          "start_tick": 2131,
+          "end_tick": 2423,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315482,
+              "length": 15
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2479,
+          "end_tick": 3245,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315498,
+              "length": 47
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 4,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3301,
+          "end_tick": 3844,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315546,
+              "length": 26
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 5,
+          "speaker_id": "0x124a10",
+          "start_tick": 3914,
+          "end_tick": 4471,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315573,
+              "length": 17
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 6,
+          "speaker_id": "0xb7f564",
+          "start_tick": 4653,
+          "end_tick": 4959,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315591,
+              "length": 9
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 7,
+          "speaker_id": "0x124a10",
+          "start_tick": 5154,
+          "end_tick": 5934,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315601,
+              "length": 30
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 8,
+          "speaker_id": "0xb7f564",
+          "start_tick": 6116,
+          "end_tick": 7815,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315632,
+              "length": 69
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 9,
+          "speaker_id": "0x124a10",
+          "start_tick": 7899,
+          "end_tick": 8303,
+          "action": "silence"
+        },
+        {
+          "cue_index": 10,
+          "speaker_id": "0xb7f564",
+          "start_tick": 8373,
+          "end_tick": 9919,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315713,
+              "length": 80
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 11,
+          "speaker_id": "0x124a10",
+          "start_tick": 10476,
+          "end_tick": 10824,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315794,
+              "length": 20
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 12,
+          "speaker_id": "0xb7f564",
+          "start_tick": 10978,
+          "end_tick": 12078,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315815,
+              "length": 43
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 13,
+          "speaker_id": "0xb7f564",
+          "start_tick": 12510,
+          "end_tick": 14056,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315859,
+              "length": 59
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 14,
+          "speaker_id": "0xb7f564",
+          "start_tick": 14252,
+          "end_tick": 15171,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315919,
+              "length": 41
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 15,
+          "speaker_id": "0x124a10",
+          "start_tick": 15436,
+          "end_tick": 16717,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12315961,
+              "length": 56
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 16,
+          "speaker_id": "0x124a10",
+          "start_tick": 17219,
+          "end_tick": 19503,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316018,
+              "length": 108
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 17,
+          "speaker_id": "0x124a10",
+          "start_tick": 20062,
+          "end_tick": 20772,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316127,
+              "length": 35
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 18,
+          "speaker_id": "0xb7f564",
+          "start_tick": 22291,
+          "end_tick": 23558,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316163,
+              "length": 39
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 19,
+          "speaker_id": "0xb7f564",
+          "start_tick": 23865,
+          "end_tick": 24812,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316203,
+              "length": 43
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 20,
+          "speaker_id": "0x124a10",
+          "start_tick": 25453,
+          "end_tick": 25801,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316247,
+              "length": 19
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 21,
+          "speaker_id": "0xb7f564",
+          "start_tick": 26219,
+          "end_tick": 26539,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316267,
+              "length": 22
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 22,
+          "speaker_id": "0x124a10",
+          "start_tick": 26721,
+          "end_tick": 27292,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316290,
+              "length": 42
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 23,
+          "speaker_id": "0xb7f564",
+          "start_tick": 27390,
+          "end_tick": 27989,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316333,
+              "length": 34
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 24,
+          "speaker_id": "0x124a10",
+          "start_tick": 28114,
+          "end_tick": 28963,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316368,
+              "length": 49
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 25,
+          "speaker_id": "0x124a10",
+          "start_tick": 29354,
+          "end_tick": 30398,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12316418,
+              "length": 41
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 26,
+          "speaker_id": "0xb7f564",
+          "start_tick": 30469,
+          "end_tick": 30886,
+          "action": "silence"
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 107,
+      "tts_offset": "0x01a46800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 487,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313321,
+              "length": 23
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0xb7f564",
+          "start_tick": 515,
+          "end_tick": 751,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313345,
+              "length": 11
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 808,
+          "end_tick": 1100,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313357,
+              "length": 20
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0xb7f564",
+          "start_tick": 1156,
+          "end_tick": 1685,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313378,
+              "length": 29
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 4,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1769,
+          "end_tick": 2967,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313408,
+              "length": 66
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 5,
+          "speaker_id": "0xb7f564",
+          "start_tick": 3023,
+          "end_tick": 3315,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313475,
+              "length": 13
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 6,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3482,
+          "end_tick": 4345,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313489,
+              "length": 49
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 7,
+          "speaker_id": "0x35d30d",
+          "start_tick": 4458,
+          "end_tick": 6631,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313539,
+              "length": 93
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 8,
+          "speaker_id": "0xb7f564",
+          "start_tick": 6673,
+          "end_tick": 7104,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313633,
+              "length": 14
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 9,
+          "speaker_id": "0xb7f564",
+          "start_tick": 7174,
+          "end_tick": 8037,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313648,
+              "length": 61
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 10,
+          "speaker_id": "0x35d30d",
+          "start_tick": 8122,
+          "end_tick": 9877,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313710,
+              "length": 77
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 11,
+          "speaker_id": "0x35d30d",
+          "start_tick": 9919,
+          "end_tick": 11075,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313788,
+              "length": 65
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 12,
+          "speaker_id": "0xb7f564",
+          "start_tick": 11131,
+          "end_tick": 11465,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313854,
+              "length": 10
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 13,
+          "speaker_id": "0x35d30d",
+          "start_tick": 11507,
+          "end_tick": 12858,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313865,
+              "length": 83
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 14,
+          "speaker_id": "0xb7f564",
+          "start_tick": 12901,
+          "end_tick": 13472,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313949,
+              "length": 17
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 15,
+          "speaker_id": "0x35d30d",
+          "start_tick": 13625,
+          "end_tick": 14851,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 12313967,
+              "length": 51
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 126,
+      "tts_offset": "0x01ded000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1741,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 150223,
+              "length": 109
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x124a10",
+          "start_tick": 1769,
+          "end_tick": 2883,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 150333,
+              "length": 86
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2911,
+          "end_tick": 5070,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 150420,
+              "length": 113
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 5168,
+          "end_tick": 6268,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 150534,
+              "length": 57
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 4,
+          "speaker_id": "0x35d30d",
+          "start_tick": 6339,
+          "end_tick": 7662,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 150592,
+              "length": 71
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 5,
+          "speaker_id": "0x35d30d",
+          "start_tick": 7843,
+          "end_tick": 8887,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 150664,
+              "length": 42
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 6,
+          "speaker_id": "0x35d30d",
+          "start_tick": 8944,
+          "end_tick": 10100,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 150707,
+              "length": 66
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 142,
+      "tts_offset": "0x01ed6000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1727,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 995117,
+              "length": 105
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1769,
+          "end_tick": 2312,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 995223,
+              "length": 35
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 170,
+      "tts_offset": "0x02042000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 41,
+          "end_tick": 1880,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 2738946,
+              "length": 120
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2034,
+          "end_tick": 3538,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 995149,
+              "length": 73
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 176,
+      "tts_offset": "0x0208c800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1908,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 2753572,
+              "length": 121
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 186,
+      "tts_offset": "0x02114800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1769,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 164434,
+              "length": 119
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1811,
+          "end_tick": 2479,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 164554,
+              "length": 60
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 227,
+      "tts_offset": "0x023bd000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x124a10",
+          "start_tick": 0,
+          "end_tick": 975,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 177714,
+              "length": 75
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 266,
+      "tts_offset": "0x02646800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1239,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 174781,
+              "length": 59
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 272,
+      "tts_offset": "0x02694000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 821,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 174676,
+              "length": 33
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 905,
+          "end_tick": 2674,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 177572,
+              "length": 70
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 273,
+      "tts_offset": "0x026a0000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1239,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 177452,
+              "length": 59
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 274,
+      "tts_offset": "0x026a6800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 821,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 174676,
+              "length": 33
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 877,
+          "end_tick": 2674,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 177643,
+              "length": 70
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 275,
+      "tts_offset": "0x026b2800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1212,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 177512,
+              "length": 59
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 288,
+      "tts_offset": "0x0275d800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 487,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3530170,
+              "length": 28
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 297,
+      "tts_offset": "0x0279a800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 975,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 503096,
+              "length": 81
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 328,
+      "tts_offset": "0x02930000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1281,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 488398,
+              "length": 86
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 370,
+      "tts_offset": "0x02b7c000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2020,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 493736,
+              "length": 125
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 376,
+      "tts_offset": "0x02bcb800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 654,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 494668,
+              "length": 29
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0xb7f564",
+          "start_tick": 724,
+          "end_tick": 1615,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 494698,
+              "length": 44
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1643,
+          "end_tick": 2757,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 494743,
+              "length": 72
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2842,
+          "end_tick": 3942,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 494816,
+              "length": 82
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 4,
+          "speaker_id": "0xb7f564",
+          "start_tick": 3984,
+          "end_tick": 5655,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 494899,
+              "length": 75
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 399,
+      "tts_offset": "0x02cc1000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x124a10",
+          "start_tick": 0,
+          "end_tick": 863,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3816964,
+              "length": 52
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 447,
+      "tts_offset": "0x02f06800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 919,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3864101,
+              "length": 63
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 448,
+      "tts_offset": "0x02f0c800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1671,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 793483,
+              "length": 70
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 449,
+      "tts_offset": "0x02f16800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1783,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 793554,
+              "length": 101
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 450,
+      "tts_offset": "0x02f20800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 752,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 793656,
+              "length": 45
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 835,
+          "end_tick": 1726,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 793702,
+              "length": 58
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1825,
+          "end_tick": 3162,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 793761,
+              "length": 73
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 451,
+      "tts_offset": "0x02f31000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1811,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 793835,
+              "length": 106
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 452,
+      "tts_offset": "0x02f3c800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1365,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 793942,
+              "length": 71
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1434,
+          "end_tick": 2283,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 794014,
+              "length": 54
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 453,
+      "tts_offset": "0x02f4a000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1769,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 794069,
+              "length": 104
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 454,
+      "tts_offset": "0x02f54000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1699,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 794174,
+              "length": 99
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 455,
+      "tts_offset": "0x02f5e000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1894,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156699,
+              "length": 112
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 456,
+      "tts_offset": "0x02f68800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1546,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156812,
+              "length": 87
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1588,
+          "end_tick": 2618,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156900,
+              "length": 52
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 457,
+      "tts_offset": "0x02f77000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1574,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156953,
+              "length": 68
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1602,
+          "end_tick": 2828,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157022,
+              "length": 66
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 458,
+      "tts_offset": "0x02f88800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1783,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157089,
+              "length": 116
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 459,
+      "tts_offset": "0x02f93800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 738,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157206,
+              "length": 61
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 460,
+      "tts_offset": "0x02f98800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1156,
+          "action": "keep_original"
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1198,
+          "end_tick": 2396,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157296,
+              "length": 66
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2438,
+          "end_tick": 3455,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157363,
+              "length": 42
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 461,
+      "tts_offset": "0x02fab000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2117,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157406,
+              "length": 103
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 463,
+      "tts_offset": "0x02fbd800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1170,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157538,
+              "length": 65
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1198,
+          "end_tick": 2591,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157604,
+              "length": 77
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 464,
+      "tts_offset": "0x02fcb000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1602,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 151706,
+              "length": 95
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1630,
+          "end_tick": 2438,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 151802,
+              "length": 22
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2591,
+          "end_tick": 3691,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 151825,
+              "length": 56
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 465,
+      "tts_offset": "0x02fde000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 654,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 151882,
+              "length": 49
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 466,
+      "tts_offset": "0x02fe2800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1616,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 151932,
+              "length": 83
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1713,
+          "end_tick": 3259,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152016,
+              "length": 81
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3329,
+          "end_tick": 4053,
+          "action": "keep_original"
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 467,
+      "tts_offset": "0x02ff8000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 821,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152126,
+              "length": 43
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 863,
+          "end_tick": 2897,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152170,
+              "length": 122
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 468,
+      "tts_offset": "0x03007000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2173,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152293,
+              "length": 97
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2326,
+          "end_tick": 3691,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152391,
+              "length": 81
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3733,
+          "end_tick": 4777,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152473,
+              "length": 64
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 469,
+      "tts_offset": "0x03020000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1699,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154210,
+              "length": 65
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1713,
+          "end_tick": 2479,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154276,
+              "length": 47
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 470,
+      "tts_offset": "0x0302e000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1462,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154324,
+              "length": 78
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 471,
+      "tts_offset": "0x03037000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2089,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154403,
+              "length": 128
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 472,
+      "tts_offset": "0x03043000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1058,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154532,
+              "length": 79
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1156,
+          "end_tick": 2117,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154612,
+              "length": 38
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 473,
+      "tts_offset": "0x0304f800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1657,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154651,
+              "length": 90
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1657,
+          "end_tick": 2465,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154742,
+              "length": 29
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2563,
+          "end_tick": 3635,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154772,
+              "length": 68
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3691,
+          "end_tick": 4930,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154841,
+              "length": 61
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 474,
+      "tts_offset": "0x0306a000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2020,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154903,
+              "length": 112
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2089,
+          "end_tick": 4220,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155016,
+              "length": 103
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 475,
+      "tts_offset": "0x03081000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1212,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 2768758,
+              "length": 82
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1295,
+          "end_tick": 2827,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 2768841,
+              "length": 81
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2911,
+          "end_tick": 4750,
+          "action": "keep_original"
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 476,
+      "tts_offset": "0x03099800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 724,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 2768951,
+              "length": 45
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 477,
+      "tts_offset": "0x0309e800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1267,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 2768997,
+              "length": 72
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1309,
+          "end_tick": 2716,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 2769070,
+              "length": 89
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 478,
+      "tts_offset": "0x030ad800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1365,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155120,
+              "length": 56
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1407,
+          "end_tick": 2591,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155177,
+              "length": 67
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 480,
+      "tts_offset": "0x030c2000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 724,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155273,
+              "length": 40
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 794,
+          "end_tick": 2702,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155314,
+              "length": 103
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2716,
+          "end_tick": 3900,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155418,
+              "length": 48
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 481,
+      "tts_offset": "0x030d7800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1574,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 151002,
+              "length": 90
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1602,
+          "end_tick": 2800,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 151093,
+              "length": 54
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 482,
+      "tts_offset": "0x030e6000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2201,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 148291,
+              "length": 109
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 483,
+      "tts_offset": "0x030f3000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1490,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152538,
+              "length": 91
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1574,
+          "end_tick": 2758,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152630,
+              "length": 60
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 484,
+      "tts_offset": "0x03102000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1936,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152691,
+              "length": 92
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1992,
+          "end_tick": 3886,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152784,
+              "length": 124
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 485,
+      "tts_offset": "0x03118800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2256,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 152909,
+              "length": 128
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2368,
+          "end_tick": 3928,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153038,
+              "length": 90
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3998,
+          "end_tick": 5419,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153129,
+              "length": 84
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 486,
+      "tts_offset": "0x03134000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 891,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153214,
+              "length": 43
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 905,
+          "end_tick": 2312,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153258,
+              "length": 74
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 487,
+      "tts_offset": "0x03141000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1616,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153333,
+              "length": 87
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1699,
+          "end_tick": 3092,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153421,
+              "length": 84
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3204,
+          "end_tick": 4875,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153506,
+              "length": 83
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 4973,
+          "end_tick": 5739,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153590,
+              "length": 61
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 488,
+      "tts_offset": "0x0315f800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1783,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153652,
+              "length": 105
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1852,
+          "end_tick": 3760,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153758,
+              "length": 96
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3887,
+          "end_tick": 5614,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153855,
+              "length": 97
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 5684,
+          "end_tick": 8122,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 153953,
+              "length": 89
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 489,
+      "tts_offset": "0x03185800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1643,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154043,
+              "length": 100
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1657,
+          "end_tick": 2520,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 154144,
+              "length": 65
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 490,
+      "tts_offset": "0x03194800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 933,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155467,
+              "length": 63
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 989,
+          "end_tick": 1880,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155531,
+              "length": 59
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1950,
+          "end_tick": 3552,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155591,
+              "length": 78
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 491,
+      "tts_offset": "0x031a8000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 961,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155670,
+              "length": 60
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1017,
+          "end_tick": 2410,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155731,
+              "length": 81
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 492,
+      "tts_offset": "0x031b5800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1922,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155813,
+              "length": 132
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2006,
+          "end_tick": 3622,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 155946,
+              "length": 93
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 493,
+      "tts_offset": "0x031ca000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1058,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156040,
+              "length": 73
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1114,
+          "end_tick": 2381,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156114,
+              "length": 86
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2396,
+          "end_tick": 3914,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156201,
+              "length": 100
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3956,
+          "end_tick": 4722,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156302,
+              "length": 42
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 494,
+      "tts_offset": "0x031e3800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1170,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156345,
+              "length": 74
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1212,
+          "end_tick": 2229,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156420,
+              "length": 73
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2270,
+          "end_tick": 3872,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156494,
+              "length": 86
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 495,
+      "tts_offset": "0x031f8800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1894,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157682,
+              "length": 109
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 496,
+      "tts_offset": "0x03203800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1992,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157792,
+              "length": 111
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2006,
+          "end_tick": 2605,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157904,
+              "length": 17
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 497,
+      "tts_offset": "0x03211800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1699,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 157922,
+              "length": 100
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 498,
+      "tts_offset": "0x0321b000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2173,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158023,
+              "length": 97
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2326,
+          "end_tick": 4109,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158121,
+              "length": 93
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 4277,
+          "end_tick": 5210,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158215,
+              "length": 55
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 499,
+      "tts_offset": "0x03234800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1407,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158271,
+              "length": 80
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 500,
+      "tts_offset": "0x0323d000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x2b343f",
+          "start_tick": 0,
+          "end_tick": 348,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158352,
+              "length": 21
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 501,
+      "tts_offset": "0x03240000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 780,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158374,
+              "length": 50
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 502,
+      "tts_offset": "0x03245000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x124a10",
+          "start_tick": 0,
+          "end_tick": 626,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158425,
+              "length": 27
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 503,
+      "tts_offset": "0x03249800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 682,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156581,
+              "length": 51
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 710,
+          "end_tick": 1727,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 156633,
+              "length": 65
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 504,
+      "tts_offset": "0x0325d800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1114,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3881016,
+              "length": 71
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 505,
+      "tts_offset": "0x03264000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x2b343f",
+          "start_tick": 0,
+          "end_tick": 1044,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3881088,
+              "length": 44
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 506,
+      "tts_offset": "0x0326a000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1142,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3886973,
+              "length": 54
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 507,
+      "tts_offset": "0x03270800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x124a10",
+          "start_tick": 0,
+          "end_tick": 543,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3887028,
+              "length": 22
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 508,
+      "tts_offset": "0x03274800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x2b343f",
+          "start_tick": 0,
+          "end_tick": 571,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3887051,
+              "length": 38
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 510,
+      "tts_offset": "0x03280000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1267,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158453,
+              "length": 84
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1351,
+          "end_tick": 2284,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158538,
+              "length": 55
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2507,
+          "end_tick": 3705,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158594,
+              "length": 74
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 3,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3733,
+          "end_tick": 5195,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158669,
+              "length": 106
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 511,
+      "tts_offset": "0x0329b000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1253,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158776,
+              "length": 87
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1379,
+          "end_tick": 3050,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158864,
+              "length": 105
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3190,
+          "end_tick": 4053,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 158970,
+              "length": 55
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 512,
+      "tts_offset": "0x032b1000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1142,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 159026,
+              "length": 48
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1212,
+          "end_tick": 2479,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 159075,
+              "length": 56
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 513,
+      "tts_offset": "0x032be000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1476,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 159132,
+              "length": 96
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 514,
+      "tts_offset": "0x032c7000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1741,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176042,
+              "length": 100
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1866,
+          "end_tick": 4025,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176143,
+              "length": 112
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 4096,
+          "end_tick": 4569,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176256,
+              "length": 36
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 515,
+      "tts_offset": "0x032de000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1992,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 1012811,
+              "length": 102
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 516,
+      "tts_offset": "0x032e9000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1978,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 1012914,
+              "length": 113
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 517,
+      "tts_offset": "0x032f4800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1170,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 1013028,
+              "length": 80
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1309,
+          "end_tick": 2075,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 1013109,
+              "length": 61
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 518,
+      "tts_offset": "0x03300800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 989,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 502518,
+              "length": 66
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1044,
+          "end_tick": 2005,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 502585,
+              "length": 36
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 2075,
+          "end_tick": 3092,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 502622,
+              "length": 71
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 519,
+      "tts_offset": "0x03311000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1058,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 1013171,
+              "length": 67
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1184,
+          "end_tick": 2117,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 1013239,
+              "length": 67
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 520,
+      "tts_offset": "0x0331d800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1337,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176293,
+              "length": 70
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1393,
+          "end_tick": 2270,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176364,
+              "length": 58
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 521,
+      "tts_offset": "0x0332a800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1323,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176423,
+              "length": 92
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1379,
+          "end_tick": 2368,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176516,
+              "length": 52
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 522,
+      "tts_offset": "0x03339000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1170,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176569,
+              "length": 70
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1198,
+          "end_tick": 2145,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176640,
+              "length": 56
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 523,
+      "tts_offset": "0x03346000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1337,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176697,
+              "length": 69
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x35d30d",
+          "start_tick": 1407,
+          "end_tick": 3496,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176767,
+              "length": 106
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x35d30d",
+          "start_tick": 3538,
+          "end_tick": 4151,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176874,
+              "length": 38
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 524,
+      "tts_offset": "0x0335b000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2145,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 176913,
+              "length": 108
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 525,
+      "tts_offset": "0x03367800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1114,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 2799917,
+              "length": 61
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 526,
+      "tts_offset": "0x0336e000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2117,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 3401966,
+              "length": 113
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 527,
+      "tts_offset": "0x03379800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 1978,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 502822,
+              "length": 90
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 528,
+      "tts_offset": "0x03384800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x35d30d",
+          "start_tick": 0,
+          "end_tick": 2006,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 502913,
+              "length": 106
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 535,
+      "tts_offset": "0x033a0000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x2b343f",
+          "start_tick": 0,
+          "end_tick": 390,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 4555556,
+              "length": 29
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 716,
+      "tts_offset": "0x046b9000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x75e28e",
+          "start_tick": 0,
+          "end_tick": 1379,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 7714736,
+              "length": 70
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x75e28e",
+          "start_tick": 1462,
+          "end_tick": 2674,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 7714807,
+              "length": 53
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 726,
+      "tts_offset": "0x04794000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x75e28e",
+          "start_tick": 0,
+          "end_tick": 1267,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 7049264,
+              "length": 57
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 730,
+      "tts_offset": "0x047e7000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x75e28e",
+          "start_tick": 0,
+          "end_tick": 724,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 7948139,
+              "length": 25
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 737,
+      "tts_offset": "0x04857000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x75e28e",
+          "start_tick": 0,
+          "end_tick": 919,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 5378741,
+              "length": 74
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 776,
+      "tts_offset": "0x04ab9800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x75e28e",
+          "start_tick": 0,
+          "end_tick": 835,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 8937567,
+              "length": 48
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0xb7f564",
+          "start_tick": 863,
+          "end_tick": 1225,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 8937616,
+              "length": 19
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x75e28e",
+          "start_tick": 1239,
+          "end_tick": 2785,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 8937636,
+              "length": 86
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 800,
+      "tts_offset": "0x04bc6000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x045793",
+          "start_tick": 0,
+          "end_tick": 1685,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 10372729,
+              "length": 125
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 925,
+      "tts_offset": "0x05130000",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7f564",
+          "start_tick": 0,
+          "end_tick": 696,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 9712543,
+              "length": 25
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0x721b33",
+          "start_tick": 808,
+          "end_tick": 1797,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 9712569,
+              "length": 59
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0x721b33",
+          "start_tick": 1839,
+          "end_tick": 3510,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 9712629,
+              "length": 114
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 938,
+      "tts_offset": "0x051ca800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0x721b33",
+          "start_tick": 0,
+          "end_tick": 835,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 9871930,
+              "length": 58
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 1027,
+      "tts_offset": "0x05907800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7680d",
+          "start_tick": 0,
+          "end_tick": 1490,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 11129608,
+              "length": 78
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 1,
+          "speaker_id": "0xb7680d",
+          "start_tick": 1588,
+          "end_tick": 3329,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 11129687,
+              "length": 96
+            }
+          ],
+          "seed": 42
+        },
+        {
+          "cue_index": 2,
+          "speaker_id": "0xb7f564",
+          "start_tick": 3357,
+          "end_tick": 4262,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 11129784,
+              "length": 46
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    },
+    {
+      "tts_voiced_index": 1044,
+      "tts_offset": "0x059e2800",
+      "turns": [
+        {
+          "cue_index": 0,
+          "speaker_id": "0xb7680d",
+          "start_tick": 0,
+          "end_tick": 1072,
+          "action": "synthesize",
+          "codec_refs": [
+            {
+              "offset": 11131796,
+              "length": 50
+            }
+          ],
+          "seed": 42
+        }
+      ]
+    }
+  ]
+}

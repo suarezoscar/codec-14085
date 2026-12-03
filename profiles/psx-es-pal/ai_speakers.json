@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "profile_id": "psx-es-pal",
+  "language": "Spanish",
+  "lang_code": "es",
+  "default_model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "low_vram_model": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+  "eq_mix": 0.72,
+  "speakers": {
+    "0x35d30d": {
+      "role": "campbell",
+      "psx_refs": [{"psx_disc": 1, "psx_block": 289}],
+      "ref_text_codec_refs": [{"offset": 151471, "length": 115}]
+    },
+    "0xb7f564": {
+      "role": "snake",
+      "psx_refs": [
+        {"psx_disc": 1, "psx_block": 21},
+        {"psx_disc": 1, "psx_block": 517}
+      ],
+      "ref_text_codec_refs": [
+        {"offset": 11554763, "length": 47},
+        {"offset": 3785085, "length": 80}
+      ]
+    },
+    "0x124a10": {
+      "role": "naomi",
+      "psx_refs": [{"psx_disc": 1, "psx_block": 316}],
+      "ref_text_codec_refs": [
+        {"offset": 2724396, "length": 115},
+        {"offset": 2724512, "length": 53}
+      ]
+    },
+    "0x2b343f": {
+      "role": "meiling",
+      "psx_refs": [{"psx_disc": 1, "psx_block": 591}],
+      "ref_text_codec_refs": [
+        {"offset": 4293754, "length": 74},
+        {"offset": 4293829, "length": 81}
+      ]
+    },
+    "0x75e28e": {
+      "role": "nastasha",
+      "psx_refs": [{"psx_disc": 1, "psx_block": 756}],
+      "ref_text_codec_refs": [{"offset": 8693896, "length": 119}]
+    },
+    "0x721b33": {
+      "role": "otacon",
+      "psx_refs": [{"psx_disc": 1, "psx_block": 885}],
+      "ref_text_codec_refs": [
+        {"offset": 9613471, "length": 108},
+        {"offset": 9613580, "length": 24}
+      ]
+    },
+    "0xb7680d": {
+      "role": "miller",
+      "psx_refs": [{"psx_disc": 1, "psx_block": 999}],
+      "ref_text_codec_refs": [
+        {"offset": 10667361, "length": 75},
+        {"offset": 10667437, "length": 85}
+      ]
+    },
+    "0x045793": {
+      "role": "meryl",
+      "psx_refs": [{"psx_disc": 1, "psx_block": 833}],
+      "ref_text_codec_refs": [{"offset": 10153676, "length": 113}]
+    }
+  }
+}

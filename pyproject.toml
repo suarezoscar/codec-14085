@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "codec-14085"
+version = "1.0.0"
+description = "Codec 140.85 — Copyright-free, deterministic classic PS1-to-GameCube (GGSEA4) voice dubbing porter using your own original discs."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1",
+    "numpy>=1.26",
+    "rich>=13.7",
+    "scipy>=1.12",
+    "soundfile>=0.12",
+    "zstandard>=0.22",
+]
+
+[project.optional-dependencies]
+gui = [
+    "customtkinter>=5.2",
+]
+ai-tts = [
+    "qwen-tts>=0.1.1",
+    "torch>=2.5",
+]
+research = [
+    "faster-whisper>=1.0",
+    "nvidia-cublas-cu12>=12.4,<13; sys_platform == 'linux'",
+    "nvidia-cudnn-cu12>=9.1,<9.15; sys_platform == 'linux'",
+    "rapidfuzz>=3.6",
+]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+codec-14085 = "mgs_tts_dub.cli:main"
+codec-14085-gui = "mgs_tts_dub.gui:launch_gui"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mgs_tts_dub"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

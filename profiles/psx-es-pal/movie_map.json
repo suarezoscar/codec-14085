@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "profile": "psx-es-pal",
+  "container": "shared/movie.dat",
+  "stage": "phase3-fmv-movies",
+  "stats": {
+    "total_voiced": 7,
+    "replaced": 6,
+    "kept_original": 1
+  },
+  "entries": [
+    {
+      "tts_voiced_index": 0,
+      "tts_block_index": 1,
+      "tts_offset": "0x001a8000",
+      "action": "replace",
+      "segments": [
+        { "psx_disc": 1, "psx_segment": 2, "psx_start_ms": 0, "psx_end_ms": 52200 }
+      ],
+      "stretch": 0.90,
+      "confidence": 1.0
+    },
+    {
+      "tts_voiced_index": 1,
+      "tts_block_index": 2,
+      "tts_offset": "0x00d36000",
+      "action": "replace",
+      "segments": [
+        { "psx_disc": 1, "psx_segment": 1, "psx_start_ms": 0, "psx_end_ms": 24100 }
+      ],
+      "stretch": 1.03,
+      "confidence": 1.0
+    },
+    {
+      "tts_voiced_index": 2,
+      "tts_block_index": 3,
+      "tts_offset": "0x011d9000",
+      "action": "replace",
+      "segments": [
+        { "psx_disc": 1, "psx_segment": 3, "psx_start_ms": 1500, "psx_end_ms": 11600 },
+        { "psx_disc": 1, "psx_segment": 3, "psx_start_ms": 13000, "psx_end_ms": 37900 }
+      ],
+      "stretch": 1.12,
+      "confidence": 1.0
+    },
+    {
+      "tts_voiced_index": 3,
+      "tts_block_index": 5,
+      "tts_offset": "0x0189a000",
+      "action": "keep_original",
+      "confidence": 0.0
+    },
+    {
+      "tts_voiced_index": 4,
+      "tts_block_index": 6,
+      "tts_offset": "0x018e5000",
+      "action": "replace",
+      "keep_tts_prefix_ms": 8000,
+      "segments": [
+        { "psx_disc": 2, "psx_segment": 0, "psx_start_ms": 200, "psx_end_ms": 23500 }
+      ],
+      "stretch": 0.90,
+      "confidence": 0.95
+    },
+    {
+      "tts_voiced_index": 5,
+      "tts_block_index": 7,
+      "tts_offset": "0x01c17000",
+      "action": "replace",
+      "segments": [
+        { "psx_disc": 2, "psx_segment": 1, "psx_start_ms": 900, "psx_end_ms": 58500, "lead_pad_ms": 300 }
+      ],
+      "stretch": 0.91,
+      "confidence": 1.0
+    },
+    {
+      "tts_voiced_index": 6,
+      "tts_block_index": 9,
+      "tts_offset": "0x04540000",
+      "action": "replace",
+      "segments": [
+        { "psx_disc": 2, "psx_segment": 2, "psx_start_ms": 0, "psx_end_ms": 22500, "lead_pad_ms": 300 }
+      ],
+      "stretch": 1.0,
+      "confidence": 1.0
+    }
+  ]
+}

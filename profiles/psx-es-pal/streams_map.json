@@ -1,0 +1,2265 @@
+{
+  "schema_version": 1,
+  "profile": "psx-es-pal",
+  "container": "shared/audio/stream/*",
+  "stage": "phase5-ingame-voices",
+  "stats": {
+    "total": 1147,
+    "replaced": 218,
+    "by_source": {
+      "stage": 68,
+      "vox": 150
+    },
+    "kept_original": 929
+  },
+  "entries": [
+    {
+      "tts_path": "shared/audio/stream/0300",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 44
+      },
+      "confidence": 0.8321
+    },
+    {
+      "tts_path": "shared/audio/stream/0302",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 37
+      },
+      "confidence": 0.7638
+    },
+    {
+      "tts_path": "shared/audio/stream/0305",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 765
+      },
+      "confidence": 0.785
+    },
+    {
+      "tts_path": "shared/audio/stream/0308",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 524
+      },
+      "confidence": 0.9189
+    },
+    {
+      "tts_path": "shared/audio/stream/0309",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 769
+      },
+      "confidence": 0.8515
+    },
+    {
+      "tts_path": "shared/audio/stream/0310",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 770
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0311",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 771
+      },
+      "confidence": 0.8972
+    },
+    {
+      "tts_path": "shared/audio/stream/0320",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 37
+      },
+      "confidence": 0.7638
+    },
+    {
+      "tts_path": "shared/audio/stream/0323",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 765
+      },
+      "confidence": 0.785
+    },
+    {
+      "tts_path": "shared/audio/stream/0326",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 524
+      },
+      "confidence": 0.9189
+    },
+    {
+      "tts_path": "shared/audio/stream/0327",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 769
+      },
+      "confidence": 0.8515
+    },
+    {
+      "tts_path": "shared/audio/stream/0328",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 770
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0329",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 771
+      },
+      "confidence": 0.8972
+    },
+    {
+      "tts_path": "shared/audio/stream/0331",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 873
+      },
+      "confidence": 0.7665
+    },
+    {
+      "tts_path": "shared/audio/stream/0335",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 578
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0336",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 579
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0337",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 580
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0338",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 581
+      },
+      "confidence": 0.9355
+    },
+    {
+      "tts_path": "shared/audio/stream/0339",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 582
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0340",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 583
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0341",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 584
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0342",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 585
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0343",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 586
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0344",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 267
+      },
+      "confidence": 0.9052
+    },
+    {
+      "tts_path": "shared/audio/stream/0345",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 588
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0346",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 589
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0347",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 590
+      },
+      "confidence": 0.9734
+    },
+    {
+      "tts_path": "shared/audio/stream/0348",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 591
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0349",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 592
+      },
+      "confidence": 0.9537
+    },
+    {
+      "tts_path": "shared/audio/stream/0350",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 705
+      },
+      "confidence": 0.9437
+    },
+    {
+      "tts_path": "shared/audio/stream/0351",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 705
+      },
+      "confidence": 0.7639
+    },
+    {
+      "tts_path": "shared/audio/stream/0354",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 1073
+      },
+      "confidence": 0.9152
+    },
+    {
+      "tts_path": "shared/audio/stream/0355",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 1073
+      },
+      "confidence": 0.919
+    },
+    {
+      "tts_path": "shared/audio/stream/0357",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad67",
+        "sample_index": 14
+      },
+      "confidence": 0.8201
+    },
+    {
+      "tts_path": "shared/audio/stream/0358",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad67",
+        "sample_index": 12
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0359",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad67",
+        "sample_index": 14
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/0418",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 948
+      },
+      "confidence": 0.9089
+    },
+    {
+      "tts_path": "shared/audio/stream/3143",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 10
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3172",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 255
+      },
+      "confidence": 0.8672
+    },
+    {
+      "tts_path": "shared/audio/stream/3197",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 238
+      },
+      "confidence": 0.7552
+    },
+    {
+      "tts_path": "shared/audio/stream/3200",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3201",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 236
+      },
+      "confidence": 0.7586
+    },
+    {
+      "tts_path": "shared/audio/stream/3237",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3240",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad42",
+        "sample_index": 38
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3247",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 8
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3254",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3256",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 43
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3261",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3262",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3263",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3273",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 21
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3275",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 21
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3276",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 21
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3277",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 53
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3285",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 37
+      },
+      "confidence": 0.7967
+    },
+    {
+      "tts_path": "shared/audio/stream/3286",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3289",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3332",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 238
+      },
+      "confidence": 0.7552
+    },
+    {
+      "tts_path": "shared/audio/stream/3335",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3336",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 236
+      },
+      "confidence": 0.7586
+    },
+    {
+      "tts_path": "shared/audio/stream/3372",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3375",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad42",
+        "sample_index": 38
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3382",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 8
+      },
+      "confidence": 0.9367
+    },
+    {
+      "tts_path": "shared/audio/stream/3388",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3389",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3390",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3391",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 43
+      },
+      "confidence": 0.9544
+    },
+    {
+      "tts_path": "shared/audio/stream/3396",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3397",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3398",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3409",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 21
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3410",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 53
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3418",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 37
+      },
+      "confidence": 0.8182
+    },
+    {
+      "tts_path": "shared/audio/stream/3422",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3441",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad42",
+        "sample_index": 38
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3464",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 238
+      },
+      "confidence": 0.7552
+    },
+    {
+      "tts_path": "shared/audio/stream/3467",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3468",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 236
+      },
+      "confidence": 0.7586
+    },
+    {
+      "tts_path": "shared/audio/stream/3488",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 926
+      },
+      "confidence": 0.7517
+    },
+    {
+      "tts_path": "shared/audio/stream/3504",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3507",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad42",
+        "sample_index": 38
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3514",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 8
+      },
+      "confidence": 0.9216
+    },
+    {
+      "tts_path": "shared/audio/stream/3520",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 43
+      },
+      "confidence": 0.7574
+    },
+    {
+      "tts_path": "shared/audio/stream/3521",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3522",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 43
+      },
+      "confidence": 0.7574
+    },
+    {
+      "tts_path": "shared/audio/stream/3523",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 43
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3528",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3529",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3530",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3533",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 37
+      },
+      "confidence": 0.9115
+    },
+    {
+      "tts_path": "shared/audio/stream/3536",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 238
+      },
+      "confidence": 0.7969
+    },
+    {
+      "tts_path": "shared/audio/stream/3539",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 21
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3541",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 21
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3542",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 53
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3550",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 37
+      },
+      "confidence": 0.7955
+    },
+    {
+      "tts_path": "shared/audio/stream/3551",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3554",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3594",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 238
+      },
+      "confidence": 0.7552
+    },
+    {
+      "tts_path": "shared/audio/stream/3597",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3598",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 236
+      },
+      "confidence": 0.7586
+    },
+    {
+      "tts_path": "shared/audio/stream/3618",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 255
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3634",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3637",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad42",
+        "sample_index": 38
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3644",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 8
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3650",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 43
+      },
+      "confidence": 0.828
+    },
+    {
+      "tts_path": "shared/audio/stream/3652",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 43
+      },
+      "confidence": 0.828
+    },
+    {
+      "tts_path": "shared/audio/stream/3653",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 43
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3658",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3659",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 19
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3663",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 14
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3666",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 535
+      },
+      "confidence": 0.7715
+    },
+    {
+      "tts_path": "shared/audio/stream/3667",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 535
+      },
+      "confidence": 0.8136
+    },
+    {
+      "tts_path": "shared/audio/stream/3668",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 535
+      },
+      "confidence": 0.7679
+    },
+    {
+      "tts_path": "shared/audio/stream/3670",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 21
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3672",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 21
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/3673",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 53
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3680",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 592
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/3681",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 37
+      },
+      "confidence": 0.7636
+    },
+    {
+      "tts_path": "shared/audio/stream/3685",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad5e",
+        "sample_index": 4
+      },
+      "confidence": 0.98
+    },
+    {
+      "tts_path": "shared/audio/stream/5013",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 34
+      },
+      "confidence": 0.777
+    },
+    {
+      "tts_path": "shared/audio/stream/5016",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 36
+      },
+      "confidence": 0.7696
+    },
+    {
+      "tts_path": "shared/audio/stream/5018",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 41
+      },
+      "confidence": 0.9282
+    },
+    {
+      "tts_path": "shared/audio/stream/5029",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 942
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5035",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 60
+      },
+      "confidence": 0.9029
+    },
+    {
+      "tts_path": "shared/audio/stream/5041",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad62",
+        "sample_index": 6
+      },
+      "confidence": 0.9279
+    },
+    {
+      "tts_path": "shared/audio/stream/5076",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad60",
+        "sample_index": 2
+      },
+      "confidence": 0.793
+    },
+    {
+      "tts_path": "shared/audio/stream/5079",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 78
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5083",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 103
+      },
+      "confidence": 0.8949
+    },
+    {
+      "tts_path": "shared/audio/stream/5084",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 104
+      },
+      "confidence": 0.7954
+    },
+    {
+      "tts_path": "shared/audio/stream/5085",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 105
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5086",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 106
+      },
+      "confidence": 0.7986
+    },
+    {
+      "tts_path": "shared/audio/stream/5087",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 109
+      },
+      "confidence": 0.8827
+    },
+    {
+      "tts_path": "shared/audio/stream/5088",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 111
+      },
+      "confidence": 0.8583
+    },
+    {
+      "tts_path": "shared/audio/stream/5089",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 112
+      },
+      "confidence": 0.9811
+    },
+    {
+      "tts_path": "shared/audio/stream/5090",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 113
+      },
+      "confidence": 0.7632
+    },
+    {
+      "tts_path": "shared/audio/stream/5098",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 265
+      },
+      "confidence": 0.9248
+    },
+    {
+      "tts_path": "shared/audio/stream/5102",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 164
+      },
+      "confidence": 0.8378
+    },
+    {
+      "tts_path": "shared/audio/stream/5103",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 165
+      },
+      "confidence": 0.7574
+    },
+    {
+      "tts_path": "shared/audio/stream/5109",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 168
+      },
+      "confidence": 0.9028
+    },
+    {
+      "tts_path": "shared/audio/stream/5110",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 109
+      },
+      "confidence": 0.8884
+    },
+    {
+      "tts_path": "shared/audio/stream/5111",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 172
+      },
+      "confidence": 0.8025
+    },
+    {
+      "tts_path": "shared/audio/stream/5112",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 173
+      },
+      "confidence": 0.7678
+    },
+    {
+      "tts_path": "shared/audio/stream/5114",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 175
+      },
+      "confidence": 0.8142
+    },
+    {
+      "tts_path": "shared/audio/stream/5121",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 182
+      },
+      "confidence": 0.8397
+    },
+    {
+      "tts_path": "shared/audio/stream/5127",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 188
+      },
+      "confidence": 0.8609
+    },
+    {
+      "tts_path": "shared/audio/stream/5130",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 191
+      },
+      "confidence": 0.77
+    },
+    {
+      "tts_path": "shared/audio/stream/5134",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 267
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5136",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 197
+      },
+      "confidence": 0.8993
+    },
+    {
+      "tts_path": "shared/audio/stream/5173",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 233
+      },
+      "confidence": 0.8328
+    },
+    {
+      "tts_path": "shared/audio/stream/5177",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 238
+      },
+      "confidence": 0.8888
+    },
+    {
+      "tts_path": "shared/audio/stream/5180",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 241
+      },
+      "confidence": 0.809
+    },
+    {
+      "tts_path": "shared/audio/stream/5181",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 242
+      },
+      "confidence": 0.9247
+    },
+    {
+      "tts_path": "shared/audio/stream/5197",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 258
+      },
+      "confidence": 0.9026
+    },
+    {
+      "tts_path": "shared/audio/stream/5204",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 37
+      },
+      "confidence": 0.7635
+    },
+    {
+      "tts_path": "shared/audio/stream/5205",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad66",
+        "sample_index": 2
+      },
+      "confidence": 0.8054
+    },
+    {
+      "tts_path": "shared/audio/stream/5206",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad66",
+        "sample_index": 2
+      },
+      "confidence": 0.7891
+    },
+    {
+      "tts_path": "shared/audio/stream/5207",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 40
+      },
+      "confidence": 0.8753
+    },
+    {
+      "tts_path": "shared/audio/stream/5220",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 52
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5239",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad66",
+        "sample_index": 2
+      },
+      "confidence": 0.7739
+    },
+    {
+      "tts_path": "shared/audio/stream/5240",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 1094
+      },
+      "confidence": 0.8518
+    },
+    {
+      "tts_path": "shared/audio/stream/5246",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 87
+      },
+      "confidence": 0.9573
+    },
+    {
+      "tts_path": "shared/audio/stream/5250",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 91
+      },
+      "confidence": 0.9359
+    },
+    {
+      "tts_path": "shared/audio/stream/5252",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 948
+      },
+      "confidence": 0.8891
+    },
+    {
+      "tts_path": "shared/audio/stream/5253",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 951
+      },
+      "confidence": 0.842
+    },
+    {
+      "tts_path": "shared/audio/stream/5261",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 100
+      },
+      "confidence": 0.9486
+    },
+    {
+      "tts_path": "shared/audio/stream/5269",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 103
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5270",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 104
+      },
+      "confidence": 0.8871
+    },
+    {
+      "tts_path": "shared/audio/stream/5273",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 105
+      },
+      "confidence": 0.8219
+    },
+    {
+      "tts_path": "shared/audio/stream/5274",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 105
+      },
+      "confidence": 0.8219
+    },
+    {
+      "tts_path": "shared/audio/stream/5278",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 109
+      },
+      "confidence": 0.8207
+    },
+    {
+      "tts_path": "shared/audio/stream/5303",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 123
+      },
+      "confidence": 0.8618
+    },
+    {
+      "tts_path": "shared/audio/stream/5312",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 1073
+      },
+      "confidence": 0.916
+    },
+    {
+      "tts_path": "shared/audio/stream/5317",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 778
+      },
+      "confidence": 0.8654
+    },
+    {
+      "tts_path": "shared/audio/stream/5319",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 524
+      },
+      "confidence": 0.918
+    },
+    {
+      "tts_path": "shared/audio/stream/5323",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 535
+      },
+      "confidence": 0.889
+    },
+    {
+      "tts_path": "shared/audio/stream/5329",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 790
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5330",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 104
+      },
+      "confidence": 0.8871
+    },
+    {
+      "tts_path": "shared/audio/stream/5331",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 557
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5332",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 1073
+      },
+      "confidence": 0.9013
+    },
+    {
+      "tts_path": "shared/audio/stream/5337",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 522
+      },
+      "confidence": 0.811
+    },
+    {
+      "tts_path": "shared/audio/stream/5339",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 48
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5343",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 535
+      },
+      "confidence": 0.8347
+    },
+    {
+      "tts_path": "shared/audio/stream/5346",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 531
+      },
+      "confidence": 0.8105
+    },
+    {
+      "tts_path": "shared/audio/stream/5347",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 532
+      },
+      "confidence": 0.7804
+    },
+    {
+      "tts_path": "shared/audio/stream/5349",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 2,
+        "psx_block": 534
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5390",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 115
+      },
+      "confidence": 0.8155
+    },
+    {
+      "tts_path": "shared/audio/stream/5392",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 118
+      },
+      "confidence": 0.822
+    },
+    {
+      "tts_path": "shared/audio/stream/5393",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 119
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5397",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 123
+      },
+      "confidence": 0.895
+    },
+    {
+      "tts_path": "shared/audio/stream/5398",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 124
+      },
+      "confidence": 0.7974
+    },
+    {
+      "tts_path": "shared/audio/stream/5401",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 127
+      },
+      "confidence": 0.7846
+    },
+    {
+      "tts_path": "shared/audio/stream/5403",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 128
+      },
+      "confidence": 0.759
+    },
+    {
+      "tts_path": "shared/audio/stream/5405",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 131
+      },
+      "confidence": 0.8204
+    },
+    {
+      "tts_path": "shared/audio/stream/5407",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 133
+      },
+      "confidence": 0.816
+    },
+    {
+      "tts_path": "shared/audio/stream/5408",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 134
+      },
+      "confidence": 0.904
+    },
+    {
+      "tts_path": "shared/audio/stream/5414",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 140
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5416",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 138
+      },
+      "confidence": 0.9535
+    },
+    {
+      "tts_path": "shared/audio/stream/5419",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 145
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5424",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 150
+      },
+      "confidence": 0.8168
+    },
+    {
+      "tts_path": "shared/audio/stream/5425",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 151
+      },
+      "confidence": 0.8185
+    },
+    {
+      "tts_path": "shared/audio/stream/5426",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 152
+      },
+      "confidence": 0.9615
+    },
+    {
+      "tts_path": "shared/audio/stream/5430",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 157
+      },
+      "confidence": 0.862
+    },
+    {
+      "tts_path": "shared/audio/stream/5436",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 157
+      },
+      "confidence": 0.7763
+    },
+    {
+      "tts_path": "shared/audio/stream/5438",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 157
+      },
+      "confidence": 0.8703
+    },
+    {
+      "tts_path": "shared/audio/stream/5439",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 161
+      },
+      "confidence": 1.0
+    },
+    {
+      "tts_path": "shared/audio/stream/5441",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad62",
+        "sample_index": 14
+      },
+      "confidence": 0.8794
+    },
+    {
+      "tts_path": "shared/audio/stream/5445",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 81
+      },
+      "confidence": 0.8155
+    },
+    {
+      "tts_path": "shared/audio/stream/5446",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 82
+      },
+      "confidence": 0.843
+    },
+    {
+      "tts_path": "shared/audio/stream/5455",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 852
+      },
+      "confidence": 0.8285
+    },
+    {
+      "tts_path": "shared/audio/stream/5458",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 90
+      },
+      "confidence": 0.8074
+    },
+    {
+      "tts_path": "shared/audio/stream/5459",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 91
+      },
+      "confidence": 0.9303
+    },
+    {
+      "tts_path": "shared/audio/stream/5461",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 91
+      },
+      "confidence": 0.7619
+    },
+    {
+      "tts_path": "shared/audio/stream/5463",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad67",
+        "sample_index": 0
+      },
+      "confidence": 0.9037
+    },
+    {
+      "tts_path": "shared/audio/stream/5467",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 82
+      },
+      "confidence": 0.8
+    },
+    {
+      "tts_path": "shared/audio/stream/5468",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 852
+      },
+      "confidence": 0.8285
+    },
+    {
+      "tts_path": "shared/audio/stream/5470",
+      "action": "replace",
+      "source": {
+        "psx_source": "stage",
+        "psx_disc": 1,
+        "bank_id": "0xad70",
+        "sample_index": 41
+      },
+      "confidence": 0.8195
+    },
+    {
+      "tts_path": "shared/audio/stream/5473",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 93
+      },
+      "confidence": 0.7826
+    },
+    {
+      "tts_path": "shared/audio/stream/5475",
+      "action": "replace",
+      "source": {
+        "psx_source": "vox",
+        "psx_disc": 1,
+        "psx_block": 97
+      },
+      "confidence": 0.9473
+    }
+  ]
+}
